@@ -1,0 +1,1576 @@
+canonical_identifier: bkk:krp/KR3ed110/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ed110/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 神仙濟世良方
+  identifiers:
+    krp: KR3ed110
+  tags:
+    kr-categories: KR3ed
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ed110.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 1, filename: KR3ed110_001-jc.yaml, hash: 'sha256:c5fa99ee5093f85ec249b2078af370c5df6f0da1755501c4097f1458633afe70'}
+  - {seq: 3, filename: KR3ed110_003-jc.yaml, hash: 'sha256:2a6a245bf01e9a9ff261f94b62b8229295b4c5452e0ebb06597bd011998df368'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ed110_001-jc.markers.yaml, hash: 'sha256:f7f782108dc93e3b398f882c66bf90cc78adc32e93cba166e2e3728aa1ca0fdb'}
+  - {seq: 3, role: markers, filename: assets/KR3ed110_003-jc.markers.yaml, hash: 'sha256:d6175b1b3b7a9cbdc8a70615120fc6403212cb95afe0a0b9e2ac400cf371199b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2.h1s1
+    span:
+    - body
+    - 0
+    - 23392
+  label: 上卷
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d2
+    span:
+    - body
+    - 2
+    - 224
+  label: 壽星序
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d3
+    span:
+    - body
+    - 224
+    - 308
+  label: 序曰
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d4
+    span:
+    - body
+    - 308
+    - 342
+  label: 壽星大仙
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d5
+    span:
+    - body
+    - 342
+    - 376
+  label: 鍾離大仙
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d6
+    span:
+    - body
+    - 376
+    - 410
+  label: 果老大仙
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d7
+    span:
+    - body
+    - 410
+    - 447
+  label: 李鐵柺大仙
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d8
+    span:
+    - body
+    - 447
+    - 450
+  label: 呂大仙
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d9
+    span:
+    - body
+    - 450
+    - 485
+  label: 曹大仙
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d10
+    span:
+    - body
+    - 485
+    - 512
+  label: 藍大仙
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d11
+    span:
+    - body
+    - 512
+    - 546
+  label: 韓大仙
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d12
+    span:
+    - body
+    - 546
+    - 581
+  label: 何大仙
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d13
+    span:
+    - body
+    - 581
+    - 617
+  label: 醉學士
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d14
+    span:
+    - body
+    - 617
+    - 652
+  label: 董大仙
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d15
+    span:
+    - body
+    - 652
+    - 686
+  label: 許大仙
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d16
+    span:
+    - body
+    - 686
+    - 721
+  label: 張大仙
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d17
+    span:
+    - body
+    - 721
+    - 747
+  label: 葛真人
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d18
+    span:
+    - body
+    - 747
+    - 795
+  label: 昴日星君
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d19
+    span:
+    - body
+    - 795
+    - 826
+  label: 華真人
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d20
+    span:
+    - body
+    - 826
+    - 861
+  label: 劉大仙
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d21
+    span:
+    - body
+    - 861
+    - 906
+  label: 柳大仙
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d22
+    span:
+    - body
+    - 906
+    - 934
+  label: 紅鸞侍者
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d23
+    span:
+    - body
+    - 934
+    - 1215
+  label: 壽星論人子息
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d24
+    span:
+    - body
+    - 1215
+    - 1959
+  label: 呂祖論治病法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d25
+    span:
+    - body
+    - 1959
+    - 2604
+  label: 又論人參性
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d26
+    span:
+    - body
+    - 2604
+    - 2729
+  label: 又論治人當分強弱
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d27
+    span:
+    - body
+    - 2729
+    - 3032
+  label: 又論病知生死
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d28
+    span:
+    - body
+    - 3032
+    - 3920
+  label: 又治癆瘵之症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d29
+    span:
+    - body
+    - 3920
+    - 4039
+  label: 董仙治臌脹方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d30
+    span:
+    - body
+    - 4039
+    - 4305
+  label: 又治心痛暴亡非寒即火方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d31
+    span:
+    - body
+    - 4305
+    - 4785
+  label: 呂祖華真人同議治乳蛾方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d32
+    span:
+    - body
+    - 4785
+    - 5009
+  label: 藍大仙治喉痛方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d33
+    span:
+    - body
+    - 5009
+    - 5520
+  label: 呂祖治噎食方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d34
+    span:
+    - body
+    - 5520
+    - 5672
+  label: 葛真人論脈訣
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d35
+    span:
+    - body
+    - 5672
+    - 5731
+  label: 葛真人制黨參代人參法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d36
+    span:
+    - body
+    - 5731
+    - 6704
+  label: 又論傷寒相舌秘法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d37
+    span:
+    - body
+    - 6704
+    - 7484
+  label: 昴日星君治小兒科三方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d38
+    span:
+    - body
+    - 7484
+    - 7998
+  label: 董大仙論治痘法五方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d39
+    span:
+    - body
+    - 7998
+    - 8140
+  label: 華真人論壞症方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d40
+    span:
+    - body
+    - 8140
+    - 8320
+  label: 許大仙治痘瘡出齊方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d41
+    span:
+    - body
+    - 8320
+    - 8581
+  label: 張大仙治四時疹方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d42
+    span:
+    - body
+    - 8581
+    - 8686
+  label: 紅鸞侍者治痘疹初起方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d43
+    span:
+    - body
+    - 8686
+    - 8761
+  label: 董大仙治水痘方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d44
+    span:
+    - body
+    - 8761
+    - 8986
+  label: 紅鸞侍者治痘將回方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d45
+    span:
+    - body
+    - 8986
+    - 9496
+  label: 葛真人論兒科秘法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d46
+    span:
+    - body
+    - 9496
+    - 9664
+  label: 張大仙治小兒感冒風寒方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d47
+    span:
+    - body
+    - 9664
+    - 10568
+  label: 紅鸞侍者治小兒雜症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d48
+    span:
+    - body
+    - 10568
+    - 10949
+  label: 呂祖治產前方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d49
+    span:
+    - body
+    - 10949
+    - 11221
+  label: 紅鸞侍者論產前
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d50
+    span:
+    - body
+    - 11221
+    - 11593
+  label: 又治難產
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d51
+    span:
+    - body
+    - 11593
+    - 12765
+  label: 華真人治癰疽對口並無名瘡毒方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d52
+    span:
+    - body
+    - 12765
+    - 13288
+  label: 昴日星君治奇症方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d53
+    span:
+    - body
+    - 13288
+    - 13493
+  label: 華真人治瘡毒神效方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d54
+    span:
+    - body
+    - 13493
+    - 13665
+  label: 許大仙治癆瘵
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d55
+    span:
+    - body
+    - 13665
+    - 13945
+  label: 李鐵柺大仙治大小便雜症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d56
+    span:
+    - body
+    - 13945
+    - 15531
+  label: 呂祖治奇瘡
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d57
+    span:
+    - body
+    - 15531
+    - 16109
+  label: 韓大仙治水臌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d58
+    span:
+    - body
+    - 16109
+    - 16513
+  label: 鍾大仙治老人
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d59
+    span:
+    - body
+    - 16513
+    - 16696
+  label: 藍大仙治少年
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d60
+    span:
+    - body
+    - 16696
+    - 16919
+  label: 昴日星君治筋脈血脈等症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d61
+    span:
+    - body
+    - 16919
+    - 17043
+  label: 鍾大仙服鬚髮藥方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d62
+    span:
+    - body
+    - 17043
+    - 17923
+  label: 呂祖治痰方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d63
+    span:
+    - body
+    - 17923
+    - 18184
+  label: 許大仙治窮人方便方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d64
+    span:
+    - body
+    - 18184
+    - 18257
+  label: 李白大仙治童子童女癆神效方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d65
+    span:
+    - body
+    - 18257
+    - 18319
+  label: 治瘟疫神效方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d66
+    span:
+    - body
+    - 18319
+    - 18568
+  label: 華真人治瘟疫丸藥方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d67
+    span:
+    - body
+    - 18568
+    - 18755
+  label: 李太白大仙治反胃
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d68
+    span:
+    - body
+    - 18755
+    - 18936
+  label: 葛真人論噎隔
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d69
+    span:
+    - body
+    - 18936
+    - 19278
+  label: 蓮池大士治氣滯胃寒膈方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d70
+    span:
+    - body
+    - 19278
+    - 19831
+  label: 紅鸞侍者治失血離魂反胃等症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d71
+    span:
+    - body
+    - 19831
+    - 20004
+  label: 葛真人論反胃之症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d72
+    span:
+    - body
+    - 20004
+    - 21149
+  label: 看花童子治胃病心痛痞塊痛方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d73
+    span:
+    - body
+    - 21149
+    - 21255
+  label: 曹大仙治痢疾方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d74
+    span:
+    - body
+    - 21255
+    - 21344
+  label: 又治亡陽方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d75
+    span:
+    - body
+    - 21344
+    - 21455
+  label: 果老大仙治斑疹方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d76
+    span:
+    - body
+    - 21455
+    - 21508
+  label: 許仙治耳聾
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d77
+    span:
+    - body
+    - 21508
+    - 21556
+  label: 華真人治疝氣方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d78
+    span:
+    - body
+    - 21556
+    - 21637
+  label: 又治婦人暗瘡
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d79
+    span:
+    - body
+    - 21637
+    - 21677
+  label: 又治血上行不止
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d80
+    span:
+    - body
+    - 21677
+    - 21842
+  label: 呂祖熨諸寒症方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d81
+    span:
+    - body
+    - 21842
+    - 22052
+  label: 又治諸怪症方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d82
+    span:
+    - body
+    - 22052
+    - 22243
+  label: 華真人治腳氣方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d83
+    span:
+    - body
+    - 22243
+    - 22444
+  label: 蓮池大士治眼目腫痛
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d84
+    span:
+    - body
+    - 22444
+    - 22788
+  label: 北斗咒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed110_jc_001-d2d85
+    span:
+    - body
+    - 22788
+    - 23392
+  label: 觀音咒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3.h1s1
+    span:
+    - body
+    - 0
+    - 37205
+  label: 下卷
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d2
+    span:
+    - body
+    - 2
+    - 296
+  label: 金母娘娘序
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d3
+    span:
+    - body
+    - 296
+    - 510
+  label: 論病已將愈
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d4
+    span:
+    - body
+    - 510
+    - 1352
+  label: 論大吐瀉渴滿發背癰腫之類
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d5
+    span:
+    - body
+    - 1352
+    - 1440
+  label: 治瘡疥方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d6
+    span:
+    - body
+    - 1440
+    - 1520
+  label: 治手汗癩頭方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d7
+    span:
+    - body
+    - 1520
+    - 1851
+  label: 治火鬱胸中方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d8
+    span:
+    - body
+    - 1851
+    - 2458
+  label: 論病已入膏肓
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d9
+    span:
+    - body
+    - 2458
+    - 2631
+  label: 論久遠痿痙二症方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d10
+    span:
+    - body
+    - 2631
+    - 3345
+  label: 論腰背骨病腿痠目生胬肉
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d11
+    span:
+    - body
+    - 3345
+    - 3646
+  label: 治痙痿二症方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d12
+    span:
+    - body
+    - 3646
+    - 4023
+  label: 論病日重併發寒熱方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d13
+    span:
+    - body
+    - 4023
+    - 4278
+  label: 論病夜重於日間方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d14
+    span:
+    - body
+    - 4278
+    - 4477
+  label: 論陰經帶陽經方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d15
+    span:
+    - body
+    - 4477
+    - 5199
+  label: 論五臟受病法惟三
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d16
+    span:
+    - body
+    - 5199
+    - 5253
+  label: 論肺熱移於大腸治法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d17
+    span:
+    - body
+    - 5253
+    - 6621
+  label: 論變症治法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d18
+    span:
+    - body
+    - 6621
+    - 6872
+  label: 論病初起治法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d19
+    span:
+    - body
+    - 6872
+    - 7227
+  label: 論傷暑傷濕燥症火症方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d20
+    span:
+    - body
+    - 7227
+    - 7724
+  label: 論病好後調理三方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d21
+    span:
+    - body
+    - 7724
+    - 8052
+  label: 一方可治二症方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d22
+    span:
+    - body
+    - 8052
+    - 8264
+  label: 人久坐必使行動然後用藥法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d23
+    span:
+    - body
+    - 8264
+    - 8671
+  label: 論過勞當逸服藥法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d24
+    span:
+    - body
+    - 8671
+    - 8977
+  label: 治病厥當立飲法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d25
+    span:
+    - body
+    - 8977
+    - 9250
+  label: 治目痛方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d26
+    span:
+    - body
+    - 9250
+    - 9473
+  label: 治兩脅背手足生瘡毒方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d27
+    span:
+    - body
+    - 9473
+    - 9548
+  label: 治諸瘡方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d28
+    span:
+    - body
+    - 9548
+    - 9679
+  label: 治騎馬囊癰等症方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d29
+    span:
+    - body
+    - 9679
+    - 10050
+  label: 治鶴膝風多骨疽足疽方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d30
+    span:
+    - body
+    - 10050
+    - 10714
+  label: 治腳脛生爛瘡腿癰方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d31
+    span:
+    - body
+    - 10714
+    - 11196
+  label: 治人忽然僕跌方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d32
+    span:
+    - body
+    - 11196
+    - 11822
+  label: 治傷寒陽症諸方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d33
+    span:
+    - body
+    - 11822
+    - 12268
+  label: 治腎水虛寒兼感寒氣方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d34
+    span:
+    - body
+    - 12268
+    - 12826
+  label: 治強陽不倒痿陽疝病方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d35
+    span:
+    - body
+    - 12826
+    - 13434
+  label: 治嘔吐痛瀉方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d36
+    span:
+    - body
+    - 13434
+    - 13963
+  label: 治氣虛下陷方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d37
+    span:
+    - body
+    - 13963
+    - 14475
+  label: 治胸腹疼痛方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d38
+    span:
+    - body
+    - 14475
+    - 14595
+  label: 治欲吐不吐並噴嚏方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d39
+    span:
+    - body
+    - 14595
+    - 14813
+  label: 治關膈等症並夢遺脫精方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d40
+    span:
+    - body
+    - 14813
+    - 14897
+  label: 治吐血神方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d41
+    span:
+    - body
+    - 14897
+    - 15140
+  label: 治虛寒久病方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d42
+    span:
+    - body
+    - 15140
+    - 15252
+  label: 論人歌色脈息法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d43
+    span:
+    - body
+    - 15252
+    - 15621
+  label: 論辨真假虛實陰陽寒熱法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d44
+    span:
+    - body
+    - 15621
+    - 15972
+  label: 論因病人之意用藥法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d45
+    span:
+    - body
+    - 15972
+    - 16294
+  label: 論春夏秋冬導引法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d46
+    span:
+    - body
+    - 16294
+    - 16657
+  label: 治膿窠瘡頑癬粉刺方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d47
+    span:
+    - body
+    - 16657
+    - 16832
+  label: 治凍瘡坐板瘡方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d48
+    span:
+    - body
+    - 16832
+    - 17123
+  label: 治虛勞怔忡驚悸方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d49
+    span:
+    - body
+    - 17123
+    - 17482
+  label: 治夏月思睡不足方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d50
+    span:
+    - body
+    - 17482
+    - 17852
+  label: 治陽明各臟腑之火
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d51
+    span:
+    - body
+    - 17852
+    - 18154
+  label: 論肝經之火
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d52
+    span:
+    - body
+    - 18154
+    - 18308
+  label: 論治各經之火
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d53
+    span:
+    - body
+    - 18308
+    - 18460
+  label: 治拂逆之症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d54
+    span:
+    - body
+    - 18460
+    - 18653
+  label: 治氣燥方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d55
+    span:
+    - body
+    - 18653
+    - 19004
+  label: 治手足麻木不能動轉方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d56
+    span:
+    - body
+    - 19004
+    - 19401
+  label: 治四季病症方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d57
+    span:
+    - body
+    - 19401
+    - 21596
+  label: 論治傷寒方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d58
+    span:
+    - body
+    - 21596
+    - 23277
+  label: 治產後諸症方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d59
+    span:
+    - body
+    - 23277
+    - 23713
+  label: 治產後心腹痛方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d60
+    span:
+    - body
+    - 23713
+    - 24341
+  label: 治癭瘤方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d61
+    span:
+    - body
+    - 24341
+    - 24601
+  label: 治遍身作痛方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d62
+    span:
+    - body
+    - 24601
+    - 24791
+  label: 治遍身生塊方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d63
+    span:
+    - body
+    - 24791
+    - 24984
+  label: 治遺尿方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d64
+    span:
+    - body
+    - 24984
+    - 25152
+  label: 治脫肛方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d65
+    span:
+    - body
+    - 25152
+    - 25388
+  label: 論脫肛方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d66
+    span:
+    - body
+    - 25388
+    - 25633
+  label: 治兩足紅腫方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d67
+    span:
+    - body
+    - 25633
+    - 27081
+  label: 治人服諸毒方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d68
+    span:
+    - body
+    - 27081
+    - 27242
+  label: 論治傷寒方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d69
+    span:
+    - body
+    - 27242
+    - 28791
+  label: 呂祖論黨參可代人參法又附經驗方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed110_jc_003-d3d70
+    span:
+    - body
+    - 28791
+    - 37205
+  label: 金母娘娘降壇詩
+  type: section
+  level: 2
+hash: sha256:2e4777de4138f483d5786a69fdd8af003888b5e2288feba5fe4d100807b1f6e0
