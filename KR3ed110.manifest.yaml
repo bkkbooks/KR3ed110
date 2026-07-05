@@ -17,11 +17,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3ed110_001.yaml, hash: 'sha256:08e14bc0907c7a76caeab528c1e12c3f8d8cd72dda1a9129d3906c254c169ef6'}
-  - {seq: 3, filename: KR3ed110_003.yaml, hash: 'sha256:30d41a4f3957b2d1c205136ba791ee5fda8aad71510148e0ddc07892f8d96141'}
+  - {seq: 1, filename: KR3ed110_001.yaml, hash: 'sha256:c5fa99ee5093f85ec249b2078af370c5df6f0da1755501c4097f1458633afe70'}
+  - {seq: 3, filename: KR3ed110_003.yaml, hash: 'sha256:2a6a245bf01e9a9ff261f94b62b8229295b4c5452e0ebb06597bd011998df368'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ed110_001.markers.yaml, hash: 'sha256:cd916439b3a4200d9ee002d1a5e9f85fd0129641fcac461dee8701778aa4b47e'}
-  - {seq: 3, role: markers, filename: assets/KR3ed110_003.markers.yaml, hash: 'sha256:0876c9e2e59e8244b7e82fc68c9f2a5f1b1a6148e8e4b2d5a316b6d715ae3a01'}
+  - {seq: 1, role: markers, filename: assets/KR3ed110_001.markers.yaml, hash: 'sha256:048f2dc9026e1d0552a22509ae994e73f405bcdabacf03bb740523e288ed471c'}
+  - {seq: 3, role: markers, filename: assets/KR3ed110_003.markers.yaml, hash: 'sha256:5c8605e029a1c6e38701747e7793c4892346707ddd6edf7e64f551ec0ec36a97'}
 table_of_contents:
 - ref:
     seq: 1
@@ -1573,7 +1573,4 @@ table_of_contents:
   label: 金母娘娘降壇詩
   type: section
   level: 2
-hash: sha256:d0c0e45ffbade365c40fd0ff116ecbde3f31e19f9cd51d506eebb74b191c5827
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:eb57f38abf49724ef41900a3d5167b5564efa67a27672e975e666c52ce713127
