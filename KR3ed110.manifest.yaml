@@ -20,8 +20,8 @@ assets:
   - {seq: 1, filename: KR3ed110_001.yaml, hash: 'sha256:bfd9b2cc5455b23ff258eeb43aa5a7d3d882d2970df6a9773518e7c18d401f4a'}
   - {seq: 3, filename: KR3ed110_003.yaml, hash: 'sha256:693c6b443a2605572c59aa6b88c7574fa569e83b9d3d9ef8bfa7d491f3cdd489'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ed110_001.markers.yaml, hash: 'sha256:7cd60cbb15121c336040c71b72c4cafd7663970cf115955bc5b5bce7b6761ab6'}
-  - {seq: 3, role: markers, filename: assets/KR3ed110_003.markers.yaml, hash: 'sha256:354f24f0fda1e8d8103a3d0fc700cc1707fa27caf81dd261b01bc323afd514de'}
+  - {seq: 1, role: markers, filename: assets/KR3ed110_001.markers.yaml, hash: 'sha256:ae7561444a657a53f1cf4c351a8af3984f25ec37dbb74e3cce29b9b9ddafe5e6'}
+  - {seq: 3, role: markers, filename: assets/KR3ed110_003.markers.yaml, hash: 'sha256:5e01116c0201e9504d8ad1fbc20219554854bd91c5cb2e82aafbdfc6cca75e9a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -1573,7 +1573,7 @@ table_of_contents:
   label: 金母娘娘降壇詩
   type: section
   level: 2
-hash: sha256:22caa4181ea1f7b443f417e603dec5fb2ff7c091f48733fe4dd05216cdd100bf
+hash: sha256:8b4f5cde43d98b8cec1e669f7464502173e35b3c2d52ef14343e6f4f71ec087f
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
